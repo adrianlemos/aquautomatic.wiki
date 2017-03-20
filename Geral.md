@@ -1,6 +1,6 @@
 ## Sobre o Projeto ##
 
-O projeto consiste em fazer um automatizado de varias funções de um Aquario. Funções essas que podem ser acionamento da iluminação fluorecente, led, controle de temperatura com PID, alem do acionamento de tomadas com timmer para ligar e desligar filtros, injeção de CO2 e etc...
+O projeto consiste em fazer um sistema automatizado para varias funções de um Aquário. Funções essas que podem ser acionamento da iluminação fluorecente, led, controle de temperatura com PID, alem do acionamento de tomadas com timer para ligar e desligar filtros, injeção de CO2 e etc...
 
 ## Caracteristicas do Projeto ##
 
