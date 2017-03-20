@@ -1,5 +1,5 @@
 # [Geral - Português do Brasil](https://github.com/adrianlemos/aquautomatic/wiki/Geral)
+O projeto consiste em fazer um sistema automatizado para varias funções de um Aquário. Funções essas que podem ser acionamento da iluminação fluorecente, led, controle de temperatura com PID, alem do acionamento de tomadas com timer para ligar e desligar filtros, injeção de CO2 e etc...
 
 # [General - English US.](https://github.com/adrianlemos/aquautomatic/wiki/General-English)
-
-Welcome to the aquautomatic wiki!
+The project has an automated system for various functions of an Aquarium. Functions that can be triggered by fluorescent lighting, led, temperature control with PID, plus the time-triggering to turn on and off filters, CO2 injection and etc ...
