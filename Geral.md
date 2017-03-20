@@ -9,8 +9,8 @@ V1.0
 Placa Principal contendo:
 
 * 1 Display 16x4.
-* 3 tomadas On/OFF.
-* 1 tomada Dimmer.
-* 1 saída 12V com PWM para acionamento de fita de LED.
-* 1 teclado com 5 funções: Up, Down, Left, Rigth e Select.
-* 1 entrada para sensor de temperatura.
+* 3 Eletrical Socket On/OFF.
+* 1 Eletrical Socket Dimmer.
+* 1 12V output with PWM for Led Activation.
+* 1 Board with a 5 function: Up, Down, Left, Rigth and Select.
+* 1 input for a temperature sensor.
